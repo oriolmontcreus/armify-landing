@@ -33,7 +33,7 @@ const OopsContent = () => {
           rel="noopener noreferrer" 
           className="inline-block bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-2 px-4 rounded transition duration-300"
         >
-          Visit my Bento.me
+          Visit my website
         </a>
       </div>
     </motion.div>
